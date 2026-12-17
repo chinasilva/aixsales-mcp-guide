@@ -1,32 +1,72 @@
-# AIXSales · 本机 AI 助手接入与实操
+# AIXSales MCP 与 Skill 集成指南
 
-[English](README.md) · [Windows 客户端](https://aixsales.com/zh-cn/ai-agent-integration/?utm_source=github&utm_medium=referral&utm_campaign=axs_g30_202612&utm_content=gh_guide_zh) · [帮助中心](https://aixsales.com/help/)
+本仓库是 **AIXSales** 的官方配置文档、MCP 接入示例与 Skill 使用指南。**AIXSales** 是一款面向 **Windows (64-bit)** 的**商业付费、闭源本地优先桌面工作台（$99.90/月）**，可将你的本地 AI Agent 转化为 **TikTok 与 Facebook 获客引擎**。
 
-用同一台 64 位 Windows 电脑上的助手查询账号、复盘已保存的评论、检查短视频排期。这里提供文档、示例提示词和练习表。客户端需另行从官网下载并激活。
+- 🌐 官方网站：[https://aixsales.com/](https://aixsales.com/)
+- 🔌 AI Agent 集成说明：[https://aixsales.com/ai-agent-integration/](https://aixsales.com/ai-agent-integration/)
+- 📖 帮助中心：[https://aixsales.com/en/help/](https://aixsales.com/en/help/)
+- 💳 定价：**$99.90 / 月**（商业授权 · 非开源）
+- 💻 运行平台：Windows 10 / 11 (64-bit) 桌面端
 
-## 第一次连接
+> **说明：** 本仓库仅包含**文档与示例文件**（文档与 CSV 示例采用 MIT 协议，见 [LICENSE](./LICENSE)）。**AIXSales 桌面端软件本身为商业闭源软件（$99.90/月）**，不包含在本仓库开源许可范围内。
 
-1. 打开「设置 → AI 助手」，在管理本机助手中安装对应 Skill。
-2. 打开本机连接服务，在助手中新建对话。
-3. 先问「列出本机客户端当前可用的操作，只读，不提交任务」。将回复与客户端核对。
+---
 
-Skill 安装适配 11 款助手。Claude Code、Codex、WorkBuddy、Qwen Code、千问办公另有内置 MCP 配置格式。实际操作以当前版本、平台和授权为准。
+## 核心能力
 
-## 双语指南
+- **81 个原生平台工具**：内置 **29 个 TikTok 工具** 与 **52 个 Facebook 工具**，统一集成在 Windows 桌面工作台中。
+- **11 个 Skill / MCP 集成**：支持连接 Claude Desktop、Cursor、Windsurf、Gemini CLI 等本地 MCP 兼容客户端。当前 AI 获客工作流与演示视频主要聚焦于 **TikTok**。
+- **本地优先隐私架构**：TikTok 与 Facebook 的账号凭证、会话和采集到的线索均保留在本地 PC；授权验证与可选联网功能仅传输必要数据。
+- **人工审批门禁**：AI Agent 生成的执行计划（例如 *12 videos · 4 accounts · Pending approval*）会先进入待审批状态，由人工确认后再执行。
 
-- [在 Windows 安装技能](guides/01-setup.md)
-- [连接支持 MCP 的助手](guides/02-mcp.md)
-- [用 Codex 查询本机记录](guides/03-codex.md)
-- [在豆包工作读取作品快照](guides/04-doubao.md)
-- [按分组检查账号状态](guides/05-account-check.md)
-- [核对四账号发布计划](guides/06-batch-preview.md)
-- [按视频复盘评论](guides/07-comments.md)
-- [区分累计与新增播放](guides/08-performance.md)
-- [调研 Facebook 公共主页和帖子](guides/09-facebook.md)
-- [先读任务回执再决定是否重试](guides/10-receipts.md)
+## 产品与方案入口
 
-## 先练习一次
+### 核心功能
+- [TikTok 获客 (TikTok Lead Generation)](https://aixsales.com/tiktok-lead-generation/) — 29 个 TikTok 原生工具
+- [Facebook 获客 (Facebook Lead Generation)](https://aixsales.com/facebook-lead-generation/) — 52 个 Facebook 原生工具
+- [多账号管理 (Multi-Account Management)](https://aixsales.com/multi-account-management/) — Windows 本地多账号管理
+- [批量视频发布 (Bulk Video Publishing)](https://aixsales.com/bulk-video-publishing/) — 支持人工审批的多账号发布计划
+- [评论区线索采集 (Comment Lead Collection)](https://aixsales.com/comment-lead-collection/) — 从评论区提取高意向潜在客户
 
-用[四市场核对表](examples/four-markets.csv)找出缺少文件的位置，再对照第六篇。示例表使用虚构账号和文件名。提问或反馈时请隐藏本机凭据、真实账号及客户资料。
+### 行业解决方案
+- [外贸出口 (Export Business)](https://aixsales.com/solutions/export-business/)
+- [跨境电商 (Cross-Border E-Commerce)](https://aixsales.com/solutions/cross-border-ecommerce/)
+- [社媒代运营机构 (Social Media Agency)](https://aixsales.com/solutions/social-media-agency/)
 
-[常见问题](FAQ.md) · [版本记录](CHANGELOG.md)
+### 方案对比
+- [AIXSales vs. Phantombuster](https://aixsales.com/vs/phantombuster/) — 本地 Windows 桌面（$99.90/月）对比云端浏览器自动化
+- [AIXSales vs. Apify](https://aixsales.com/vs/apify/) — 垂直 TikTok/Facebook 获客工作台对比按算力计费的通用云爬虫
+
+---
+
+## MCP 脱敏配置示例
+
+安装并激活 **AIXSales Windows 客户端**后，将 **AI Acquisition** 面板中的本地地址和令牌填入你的 AI 客户端配置（完整说明见 [`guides/02-mcp.md`](./guides/02-mcp.md)）：
+
+```json
+{
+  "mcpServers": {
+    "aixsales": {
+      "url": "http://127.0.0.1:<LOCAL_PORT>/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_LOCAL_AIXSALES_MCP_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+*提示：请将 `<LOCAL_PORT>` 与 `<YOUR_LOCAL_AIXSALES_MCP_TOKEN>` 替换为本地客户端实际生成的值，切勿将真实令牌提交到公开仓库。*
+
+---
+
+## 仓库目录
+
+| 路径 | 说明 |
+| --- | --- |
+| [guides/01-setup.md](./guides/01-setup.md) – [guides/10-receipts.md](./guides/10-receipts.md) | 安装配置、MCP 连接、Skill 使用与执行回执指南 |
+| [examples/four-markets.csv](./examples/four-markets.csv) | 四大市场规划示例 CSV |
+| [FAQ.md](./FAQ.md) | 授权、隐私与 MCP 常见问题 |
+| [CHANGELOG.md](./CHANGELOG.md) | 文档更新记录 |
+| [README.md](./README.md) | 英文说明 |
+| [LICENSE](./LICENSE) | MIT 协议（仅限本仓库文档与示例文件，不含商业客户端） |

@@ -27,3 +27,47 @@ Skill 提供操作说明，MCP 连接本机工具。在「连接与高级设置�
 看到工具列表后再核对具体操作。缺少工具时检查服务开关、客户端版本、授权范围及会话是否在更新后新建。
 
 [对应操作指南](https://aixsales.com/help/article/t60) · [返回中文目录](../README.zh-CN.md)
+
+---
+
+## Local MCP Client Configuration (Sanitized Example)
+
+Replace the placeholders below with the local port and token generated inside the **AI Acquisition** panel of your licensed **AIXSales for Windows** desktop app (`$99.90/month`).
+
+### Option A: Streamable HTTP / Remote-style Local Endpoint
+*(Use for MCP clients that support `url` + `headers` directly.)*
+
+```json
+{
+  "mcpServers": {
+    "aixsales": {
+      "url": "http://127.0.0.1:<LOCAL_PORT>/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_LOCAL_AIXSALES_MCP_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+### Option B: Stdio Bridge Example
+*(Use if your MCP client expects a local command launcher — e.g., Claude Desktop `claude_desktop_config.json`.)*
+
+```json
+{
+  "mcpServers": {
+    "aixsales": {
+      "command": "<PATH_TO_AIXSALES_MCP_BRIDGE_EXE>",
+      "args": [
+        "--endpoint",
+        "http://127.0.0.1:<LOCAL_PORT>/mcp"
+      ],
+      "env": {
+        "AIXSALES_MCP_TOKEN": "<YOUR_LOCAL_AIXSALES_MCP_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+> **Security & Compatibility Note:** Never commit your real `AIXSALES_MCP_TOKEN` or local account data to Git. Config schema keys (`mcpServers`, `url`, `headers`, `command`, `env`) may vary slightly by client (Claude Desktop, Cursor, Windsurf, Gemini CLI) — verify against your client's current MCP documentation.

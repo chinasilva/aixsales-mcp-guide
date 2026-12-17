@@ -1,34 +1,72 @@
-# AIXSales · AI assistant setup and workflow guides
+# AIXSales MCP & Skill Integration Guide
 
-[简体中文](README.zh-CN.md) · [Windows desktop app](https://aixsales.com/ai-agent-integration/?utm_source=github&utm_medium=referral&utm_campaign=axs_g30_202612&utm_content=gh_guide_en) · [Help Center](https://aixsales.com/en/help/)
+Official documentation, MCP configuration examples, and Skill guides for **AIXSales** — a **commercial, closed-source, local-first Windows (64-bit) desktop workspace ($99.90/month)** that turns your local AI agent into a **TikTok & Facebook lead generation engine**.
 
-Connect your own AI assistant to AIXSales on a 64-bit Windows PC. Start with a read-only check, verify a saved task and preview a video plan before approving any action.
+- 🌐 Official Website: [https://aixsales.com/](https://aixsales.com/)
+- 🔌 AI Agent Integration: [https://aixsales.com/ai-agent-integration/](https://aixsales.com/ai-agent-integration/)
+- 📖 Help Center: [https://aixsales.com/en/help/](https://aixsales.com/en/help/)
+- 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
+- 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
-AIXSales is a licensed desktop product. This repository contains documentation, example prompts and a synthetic planning sheet. Install the app from its official site. Use the same computer for the assistant and the running app. Keep access tokens, account records and private media out of issues and screenshots.
+> **Important:** This repository contains **documentation and example files only** (licensed under MIT — see [LICENSE](./LICENSE)). The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
 
-## Start here
+---
 
-1. Open Settings → AI Agents and install the matching Skill.
-2. Enable the local service. Start a new chat in your assistant.
-3. Ask which actions are available in the running client, without submitting any task.
+## What AIXSales Includes
 
-The app offers 11 Skill installation profiles and built-in MCP configuration formats for Claude Code, Codex, WorkBuddy, Qwen Code and Qwen Office. Available actions vary by client version, platform and authorization.
+- **81 native platform tools:** **29 TikTok tools** and **52 Facebook tools** maintained inside one Windows desktop workspace.
+- **11 Skill / MCP integrations:** Connect local AI clients (Claude Desktop, Cursor, Windsurf, Gemini CLI, and other MCP-compatible agents) to real social workflows. Current AI acquisition workflows and product demos focus primarily on **TikTok**.
+- **Local-first privacy architecture:** Your TikTok/Facebook credentials, account sessions, and collected leads stay on your PC. Licensing and optional online features transmit only what is needed.
+- **Approval-gated execution:** Instead of letting an AI agent run blindly on live accounts, AIXSales stages structured plans (e.g., *12 videos · 4 accounts · Pending approval*) for human review before execution.
 
-## Workflows
+## Core Tool & Solution Pages
 
-- [Install the Skill on Windows](guides/01-setup.md)
-- [Connect a compatible MCP client](guides/02-mcp.md)
-- [Start a read-only Codex session](guides/03-codex.md)
-- [Read a saved snapshot in Doubao Work](guides/04-doubao.md)
-- [Check which accounts need attention](guides/05-account-check.md)
-- [Check a four-account video plan](guides/06-batch-preview.md)
-- [Review saved comments by video](guides/07-comments.md)
-- [Compare cumulative and incremental views](guides/08-performance.md)
-- [Research Facebook Pages and posts](guides/09-facebook.md)
-- [Read a task receipt before retrying](guides/10-receipts.md)
+### Platform Capabilities
+- [TikTok Lead Generation](https://aixsales.com/tiktok-lead-generation/) — 29 native TikTok tools for discovery, outreach prep, and AI workflows
+- [Facebook Lead Generation](https://aixsales.com/facebook-lead-generation/) — 52 native Facebook tools for group/page prospecting and lead workflows
+- [Multi-Account Management](https://aixsales.com/multi-account-management/) — Manage multiple social accounts locally on Windows
+- [Bulk Video Publishing](https://aixsales.com/bulk-video-publishing/) — Stage approval-gated multi-account publishing plans
+- [Comment Lead Collection](https://aixsales.com/comment-lead-collection/) — Capture intent signals directly from video and post comments
 
-## A small test you can run without posting
+### Industry Solutions
+- [Export Business](https://aixsales.com/solutions/export-business/) — B2B buyer discovery across TikTok and Facebook
+- [Cross-Border E-Commerce](https://aixsales.com/solutions/cross-border-ecommerce/) — Creator research and regional publishing workflows
+- [Social Media Agency](https://aixsales.com/solutions/social-media-agency/) — Local-first client account isolation with human approval gates
 
-Open the [four-market planning sheet](examples/four-markets.csv). Find the missing file in a 12-slot plan, then check the answer in the batch preview guide. All accounts and filenames in the sheet are fictional.
+### Comparisons
+- [AIXSales vs. Phantombuster](https://aixsales.com/vs/phantombuster/) — Local Windows desktop ($99.90/mo) vs. cloud browser Phantoms and session cookie uploads
+- [AIXSales vs. Apify](https://aixsales.com/vs/apify/) — Purpose-built TikTok & Facebook workspace vs. variable compute-unit scraping Actors
 
-[FAQ](FAQ.md) · [Release notes](CHANGELOG.md)
+---
+
+## Quick MCP Configuration Example (Sanitized)
+
+After installing and activating **AIXSales for Windows**, copy your local MCP endpoint and token from the **AI Acquisition** panel into your AI client config (see [`guides/02-mcp.md`](./guides/02-mcp.md) for full details):
+
+```json
+{
+  "mcpServers": {
+    "aixsales": {
+      "url": "http://127.0.0.1:<LOCAL_PORT>/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_LOCAL_AIXSALES_MCP_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+*Note: Replace `<LOCAL_PORT>` and `<YOUR_LOCAL_AIXSALES_MCP_TOKEN>` with the values shown in your local AIXSales desktop app. Do not commit live tokens to version control.*
+
+---
+
+## Repository Structure
+
+| Path | Description |
+| --- | --- |
+| [guides/01-setup.md](./guides/01-setup.md) – [guides/10-receipts.md](./guides/10-receipts.md) | Step-by-step setup, MCP connection, Skills, and execution receipt guides |
+| [examples/four-markets.csv](./examples/four-markets.csv) | Sample multi-market planning CSV |
+| [FAQ.md](./FAQ.md) | Frequently asked questions on licensing, privacy, and MCP setup |
+| [CHANGELOG.md](./CHANGELOG.md) | Documentation updates |
+| [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
+| [LICENSE](./LICENSE) | MIT license (documentation and CSV examples only; excludes proprietary software) |
