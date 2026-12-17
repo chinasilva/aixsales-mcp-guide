@@ -1,5 +1,7 @@
 # AIXSales MCP & Skill Integration Guide
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
+
 Official documentation, MCP configuration examples, and Skill guides for **AIXSales** — a **commercial, closed-source, local-first Windows (64-bit) desktop workspace ($99.90/month)** that turns your local AI agent into a **TikTok & Facebook lead generation engine**.
 
 - 🌐 Official Website: [https://aixsales.com/](https://aixsales.com/)
