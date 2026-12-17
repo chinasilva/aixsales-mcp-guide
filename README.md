@@ -60,6 +60,12 @@ After installing and activating **AIXSales for Windows**, copy your local MCP en
 
 ---
 
+## MCP Directory & Inspector
+
+AIXSales is submitted to the [Glama MCP Server Directory](https://glama.ai/mcp/servers). You can browse MCP servers and test MCP tool definitions online with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
 ## Repository Structure
 
 | Path | Description |
