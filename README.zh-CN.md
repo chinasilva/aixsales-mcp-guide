@@ -1,5 +1,7 @@
 # AIXSales MCP 与 Skill 集成指南
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
+
 本仓库是 **AIXSales** 的官方配置文档、MCP 接入示例与 Skill 使用指南。**AIXSales** 是一款面向 **Windows (64-bit)** 的**商业付费、闭源本地优先桌面工作台（$99.90/月）**，可将你的本地 AI Agent 转化为 **TikTok 与 Facebook 获客引擎**。
 
 - 🌐 官方网站：[https://aixsales.com/](https://aixsales.com/)
