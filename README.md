@@ -10,7 +10,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 - 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
 - 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
-> **Important:** This repository contains **documentation and example files only** (licensed under MIT — see [LICENSE](./LICENSE)). The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
+> **Important:** The [MIT license](./LICENSE) covers the documentation, examples, and the two verification files listed there. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
 
 ---
 
@@ -63,9 +63,15 @@ After installing and activating **AIXSales for Windows**, choose one of the **5 
 
 ---
 
+## Windows MCP verification
+
+Two local checks of the activated Windows **1.0.139** release each returned **139 MCP tools** with matching names and input schemas. Both checks used an isolated copy of the installed application. Neither invoked any tools. This version-specific discovery count is separate from the 81 native platform features.
+
+[Reproduce the check](./verification/1.0.139/VERIFICATION.md) · [Read the sanitized receipt](./verification/1.0.139/discovery-1.0.139.json) · [Inspect the Python probe](./verification/1.0.139/verify_mcp.py)
+
 ## MCP Directory & Inspector
 
-AIXSales is submitted to the [Glama MCP Server Directory](https://glama.ai/mcp/servers). You can browse MCP servers and test MCP tool definitions online with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector) are general references. The Windows results above come from our local checks. We make no claim of a Glama build or score. Keep your desktop token on your PC.
 
 ---
 
@@ -78,4 +84,4 @@ AIXSales is submitted to the [Glama MCP Server Directory](https://glama.ai/mcp/s
 | [FAQ.md](./FAQ.md) | Frequently asked questions on licensing, privacy, and MCP setup |
 | [CHANGELOG.md](./CHANGELOG.md) | Documentation updates |
 | [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
-| [LICENSE](./LICENSE) | MIT license (documentation and CSV examples only; excludes proprietary software) |
+| [LICENSE](./LICENSE) | MIT license for documentation, examples and the two listed verification files |

@@ -1,10 +1,14 @@
-MIT License (Documentation and Example Files Only)
+MIT License (Documentation, Examples, and Listed Verification Files)
 
 Copyright (c) 2026 AIXSales (https://aixsales.com/)
 
 Scope Notice:
 This MIT License applies ONLY to the documentation, Markdown guides, JSON configuration
-templates, and CSV example files contained in this repository (`chinasilva/aixsales-mcp-guide`).
+templates, CSV examples, and the following two verification files in this repository
+(`chinasilva/aixsales-mcp-guide`).
+
+- verification/1.0.139/verify_mcp.py
+- verification/1.0.139/discovery-1.0.139.json
 
 Exclusion of Proprietary Software:
 The AIXSales Windows desktop application, binaries, backend services, native platform
@@ -13,7 +17,7 @@ NOT open-source and are NOT covered by this license. They are proprietary commer
 software available exclusively under a paid license ($99.90/month) at https://aixsales.com/.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the documentation and example files in this repository (the "Docs"), to deal
+of the materials identified in the Scope Notice above (the "Docs"), to deal
 in the Docs without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Docs, and to permit persons to whom the Docs are
