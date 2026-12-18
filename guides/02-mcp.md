@@ -1,6 +1,6 @@
 # Connect a compatible MCP client
 
-A Skill describes how to perform a workflow. MCP connects the assistant to local tools. In Connection & Advanced Settings, choose the format for Claude Code, Codex, WorkBuddy, Qwen Code or Qwen Office. Use the client-generated address and the credential storage recommended by your assistant. Keep the local service on the same PC.
+A Skill describes how to perform a workflow. MCP connects the assistant to local tools. In Connection & Advanced Settings, AIXSales provides **5 built-in MCP configuration formats** for Claude Code, Codex, WorkBuddy, Qwen Code, and Qwen Office (distinct from the **11 AI assistants** with Skill installation profiles in [`FAQ.md`](../FAQ.md)). Other MCP-compatible clients can be configured manually according to their own documentation and verified with a read-only check; feature parity across clients is not guaranteed. Use the client-generated address and the credential storage recommended by your assistant, and keep the local service on the same PC.
 
 ### Try this prompt
 
@@ -16,7 +16,7 @@ A list of available tools confirms discovery. If tools are missing, check the se
 
 ## 连接支持 MCP 的助手
 
-Skill 提供操作说明，MCP 连接本机工具。在「连接与高级设置」选择 Claude Code、Codex、WorkBuddy、Qwen Code 或千问办公对应的格式。使用界面显示的地址，在本机按助手要求配置授权信息。不要把凭据放进对话或仓库。
+Skill 提供操作说明，MCP 连接本机工具。在「连接与高级设置」中，AIXSales 提供 **5 个内置 MCP 配置格式**：Claude Code、Codex、WorkBuddy、Qwen Code、千问办公（区别于 [`FAQ.md`](../FAQ.md) 中提供 Skill 安装适配的 **11 款助手**）。其他支持 MCP 的客户端请按各自文档手动配置，并用只读操作验证连接，不承诺各客户端功能等价。使用界面显示的地址，在本机按助手要求配置授权信息，不要把凭据放进对话或仓库。
 
 ### 可以这样问
 
@@ -32,7 +32,7 @@ Skill 提供操作说明，MCP 连接本机工具。在「连接与高级设置�
 
 ## Local MCP Client Configuration (Sanitized Example)
 
-Replace the placeholders below with the local port and token generated inside the **AI Acquisition** panel of your licensed **AIXSales for Windows** desktop app (`$99.90/month`).
+For the **5 built-in MCP configuration formats**, copy the generated format directly from Connection & Advanced Settings. The sanitized examples below are for manual configuration reference: replace the placeholders with the local port and token from the **AI Acquisition** panel of your licensed **AIXSales for Windows** desktop app (`$99.90/month`).
 
 ### Option A: Streamable HTTP / Remote-style Local Endpoint
 *(Use for MCP clients that support `url` + `headers` directly.)*
@@ -51,7 +51,7 @@ Replace the placeholders below with the local port and token generated inside th
 ```
 
 ### Option B: Stdio Bridge Example
-*(Use if your MCP client expects a local command launcher — e.g., Claude Desktop `claude_desktop_config.json`.)*
+*(Structure example only for MCP clients that expect a local command launcher, such as Claude Desktop `claude_desktop_config.json`; not one of the 5 built-in MCP configuration formats.)*
 
 ```json
 {
@@ -70,4 +70,4 @@ Replace the placeholders below with the local port and token generated inside th
 }
 ```
 
-> **Security & Compatibility Note:** Never commit your real `AIXSALES_MCP_TOKEN` or local account data to Git. Config schema keys (`mcpServers`, `url`, `headers`, `command`, `env`) may vary slightly by client (Claude Desktop, Cursor, Windsurf, Gemini CLI) — verify against your client's current MCP documentation.
+> **Security & Compatibility Note:** Never commit your real `AIXSALES_MCP_TOKEN` or local account data to Git. Config schema keys (`mcpServers`, `url`, `headers`, `command`, `env`) vary by client — configure other MCP-compatible clients according to their own documentation, verify the connection with a read-only check first, and note that feature parity across clients is not guaranteed.

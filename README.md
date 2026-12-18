@@ -15,7 +15,8 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 ## What AIXSales Includes
 
 - **81 native platform tools:** **29 TikTok tools** and **52 Facebook tools** maintained inside one Windows desktop workspace.
-- **11 Skill / MCP integrations:** Connect local AI clients (Claude Desktop, Cursor, Windsurf, Gemini CLI, and other MCP-compatible agents) to real social workflows. Current AI acquisition workflows and product demos focus primarily on **TikTok**.
+- **Skill installation profiles for 11 AI assistants:** Provides Skill installation support for 11 external AI assistants (see [`FAQ.md`](./FAQ.md) for the full list). Current AI acquisition workflows and product demos focus primarily on **TikTok**.
+- **Local MCP connection & 5 built-in configuration formats:** Provides built-in MCP configuration formats for **Claude Code, Codex, WorkBuddy, Qwen Code, and Qwen Office** (see [`guides/02-mcp.md`](./guides/02-mcp.md)). Other MCP-compatible clients can be configured manually according to their own documentation and verified with a read-only check; feature parity across clients is not guaranteed.
 - **Local-first privacy architecture:** Your TikTok/Facebook credentials, account sessions, and collected leads stay on your PC. Licensing and optional online features transmit only what is needed.
 - **Approval-gated execution:** Instead of letting an AI agent run blindly on live accounts, AIXSales stages structured plans (e.g., *12 videos · 4 accounts · Pending approval*) for human review before execution.
 
@@ -41,7 +42,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 
 ## Quick MCP Configuration Example (Sanitized)
 
-After installing and activating **AIXSales for Windows**, copy your local MCP endpoint and token from the **AI Acquisition** panel into your AI client config (see [`guides/02-mcp.md`](./guides/02-mcp.md) for full details):
+After installing and activating **AIXSales for Windows**, choose one of the **5 built-in MCP configuration formats** in Connection & Advanced Settings, or adapt the sanitized example below with your local endpoint and token from the **AI Acquisition** panel (see [`guides/02-mcp.md`](./guides/02-mcp.md) for details):
 
 ```json
 {

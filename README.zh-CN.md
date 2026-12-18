@@ -15,7 +15,8 @@
 ## 核心能力
 
 - **81 个原生平台工具**：内置 **29 个 TikTok 工具** 与 **52 个 Facebook 工具**，统一集成在 Windows 桌面工作台中。
-- **11 个 Skill / MCP 集成**：支持连接 Claude Desktop、Cursor、Windsurf、Gemini CLI 等本地 MCP 兼容客户端。当前 AI 获客工作流与演示视频主要聚焦于 **TikTok**。
+- **为 11 款助手提供 Skill 安装适配**：支持为 11 款外部 AI 助手安装和更新 Skill（完整名单见 [`FAQ.md`](./FAQ.md)）。当前 AI 获客工作流与演示视频主要聚焦于 **TikTok**。
+- **本地 MCP 连接与 5 个内置配置格式**：在客户端内提供 **Claude Code、Codex、WorkBuddy、Qwen Code、千问办公** 5 个内置 MCP 配置格式（详见 [`guides/02-mcp.md`](./guides/02-mcp.md)）。其他支持 MCP 的客户端请按各自文档手动配置，并用只读操作验证连接，不承诺各客户端功能等价。
 - **本地优先隐私架构**：TikTok 与 Facebook 的账号凭证、会话和采集到的线索均保留在本地 PC；授权验证与可选联网功能仅传输必要数据。
 - **人工审批门禁**：AI Agent 生成的执行计划（例如 *12 videos · 4 accounts · Pending approval*）会先进入待审批状态，由人工确认后再执行。
 
@@ -41,7 +42,7 @@
 
 ## MCP 脱敏配置示例
 
-安装并激活 **AIXSales Windows 客户端**后，将 **AI Acquisition** 面板中的本地地址和令牌填入你的 AI 客户端配置（完整说明见 [`guides/02-mcp.md`](./guides/02-mcp.md)）：
+安装并激活 **AIXSales Windows 客户端**后，可在「连接与高级设置」中直接选用 **5 个内置 MCP 配置格式**，或参考下方脱敏示例，将 **AI Acquisition** 面板中的本地地址和令牌填入你的 AI 客户端配置（完整说明见 [`guides/02-mcp.md`](./guides/02-mcp.md)）：
 
 ```json
 {
