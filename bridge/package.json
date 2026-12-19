@@ -1,0 +1,18 @@
+{
+  "name": "aixsales-mcp-bridge",
+  "version": "0.1.0",
+  "description": "Read-only stdio MCP diagnostics and desktop metadata for AIXSales",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "aixsales-mcp-bridge": "src/index.js" },
+  "files": ["src"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "ajv": "8.20.0"
+  }
+}

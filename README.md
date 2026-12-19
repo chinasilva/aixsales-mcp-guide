@@ -2,6 +2,8 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
 
+[**AIXSales MCP Bridge**](./bridge/) is an MIT-licensed stdio server with four read-only tools. Check the Bridge version and connection offline, or connect it to the local Windows app to read its version, Skill compatibility and capability catalog. [Install and verify](./bridge/README.md) · [Dockerfile](./Dockerfile) · [Test receipts](./bridge/evidence/)
+
 Official documentation, MCP configuration examples, and Skill guides for **AIXSales** — a **commercial, closed-source, local-first Windows (64-bit) desktop workspace ($99.90/month)** that turns your local AI agent into a **TikTok & Facebook lead generation engine**.
 
 - 🌐 Official Website: [https://aixsales.com/](https://aixsales.com/)
@@ -10,7 +12,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 - 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
 - 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
-> **Important:** The [MIT license](./LICENSE) covers the documentation, examples, and the verification files listed there. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
+> **Important:** The [MIT license](./LICENSE) covers the Bridge, its container build files, documentation, examples and the listed verification files. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
 
 ---
 
@@ -90,4 +92,4 @@ The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP In
 | [FAQ.md](./FAQ.md) | Frequently asked questions on licensing, privacy, and MCP setup |
 | [CHANGELOG.md](./CHANGELOG.md) | Documentation updates |
 | [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
-| [LICENSE](./LICENSE) | MIT license for documentation, examples and the listed verification files |
+| [LICENSE](./LICENSE) | MIT license for the Bridge and the other materials listed there |

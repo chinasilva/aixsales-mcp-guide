@@ -2,6 +2,8 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
 
+[**AIXSales MCP Bridge**](./bridge/) 是采用 MIT 许可的 stdio 服务，提供 4 个只读工具。离线可查 Bridge 版本和连接配置，接入本机 Windows 桌面端后可查客户端版本、Skill 兼容状态及能力目录。[安装与验收](./bridge/README.md) · [Dockerfile](./Dockerfile) · [测试回执](./bridge/evidence/)
+
 本仓库是 **AIXSales** 的官方配置文档、MCP 接入示例与 Skill 使用指南。**AIXSales** 是一款面向 **Windows (64-bit)** 的**商业付费、闭源本地优先桌面工作台（$99.90/月）**，可将你的本地 AI Agent 转化为 **TikTok 与 Facebook 获客引擎**。
 
 - 🌐 官方网站：[https://aixsales.com/](https://aixsales.com/)
@@ -10,7 +12,7 @@
 - 💳 定价：**$99.90 / 月**（商业授权 · 非开源）
 - 💻 运行平台：Windows 10 / 11 (64-bit) 桌面端
 
-> **说明：** [MIT 许可](./LICENSE)覆盖本仓库的文档、示例及许可中列明的验证文件。**AIXSales 桌面端软件本身为商业闭源软件（$99.90/月）**，不包含在本仓库开源许可范围内。
+> **说明：** [MIT 许可](./LICENSE)覆盖 Bridge、容器构建文件、本仓库的文档、示例及许可中列明的验证文件。**AIXSales 桌面端软件本身为商业闭源软件（$99.90/月）**，不包含在本仓库开源许可范围内。
 
 ---
 
@@ -86,4 +88,4 @@
 | [FAQ.md](./FAQ.md) | 授权、隐私与 MCP 常见问题 |
 | [CHANGELOG.md](./CHANGELOG.md) | 文档更新记录 |
 | [README.md](./README.md) | 英文说明 |
-| [LICENSE](./LICENSE) | MIT 协议（文档、示例和列明的验证文件，不含商业客户端） |
+| [LICENSE](./LICENSE) | MIT 协议（Bridge、文档、示例和列明的验证文件，不含商业客户端） |

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-19T13:14:34+00:00",
+  "transport": "stdio",
+  "protocol": "2025-11-25",
+  "bridge_version": "0.1.0",
+  "mode": "docker-offline",
+  "tools": [
+    "bridge_status",
+    "bridge_version",
+    "meta_capabilities",
+    "meta_get"
+  ],
+  "bridge_schemas_sha256": "98fd406754d294a0adf22fb0aae0bdec34df30b81f5f1bb4a7b41e727c7468c0",
+  "forwarded_schemas_sha256": "ab40ff46497200d4c26b22460115d27ab2144d997cfce8fff5963ad8b69b46e0",
+  "connected": false,
+  "offline_metadata_errors": 2
+}

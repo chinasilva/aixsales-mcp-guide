@@ -1,0 +1,56 @@
+[
+  {
+    "utc": "2026-12-19T13:08:21+00:00",
+    "transport": "stdio",
+    "protocol": "2025-11-25",
+    "bridge_version": "0.1.0",
+    "mode": "windows-comparison",
+    "tools": [
+      "bridge_status",
+      "bridge_version",
+      "meta_capabilities",
+      "meta_get"
+    ],
+    "bridge_schemas_sha256": "98fd406754d294a0adf22fb0aae0bdec34df30b81f5f1bb4a7b41e727c7468c0",
+    "forwarded_schemas_sha256": "ab40ff46497200d4c26b22460115d27ab2144d997cfce8fff5963ad8b69b46e0",
+    "desktop_version": "1.0.139",
+    "desktop_schemas_sha256": "a35abbf51d07130929aea3b3e4aa05238df52d4a072e81d9e1ea2e1ca7c4e2fc",
+    "desktop_tools": 139,
+    "direct_matches_bridge": {
+      "meta_get": "3d923a746b83b6655a3a8c7a3968ea1614046fdb747f7bfb7d9cff968cd09a7b",
+      "meta_capabilities": "c81b9485ef7f507a97317f844edfbfa4c874a1251ede1ca2352fe8b25de3deb2"
+    },
+    "skill_status": "current",
+    "licensed": true,
+    "statistics_definitions": 10,
+    "process_verified_before_and_after": true,
+    "matches_codex_baseline": true
+  },
+  {
+    "utc": "2026-12-19T13:08:21+00:00",
+    "transport": "stdio",
+    "protocol": "2025-11-25",
+    "bridge_version": "0.1.0",
+    "mode": "windows-comparison",
+    "tools": [
+      "bridge_status",
+      "bridge_version",
+      "meta_capabilities",
+      "meta_get"
+    ],
+    "bridge_schemas_sha256": "98fd406754d294a0adf22fb0aae0bdec34df30b81f5f1bb4a7b41e727c7468c0",
+    "forwarded_schemas_sha256": "ab40ff46497200d4c26b22460115d27ab2144d997cfce8fff5963ad8b69b46e0",
+    "desktop_version": "1.0.139",
+    "desktop_schemas_sha256": "a35abbf51d07130929aea3b3e4aa05238df52d4a072e81d9e1ea2e1ca7c4e2fc",
+    "desktop_tools": 139,
+    "direct_matches_bridge": {
+      "meta_get": "3d923a746b83b6655a3a8c7a3968ea1614046fdb747f7bfb7d9cff968cd09a7b",
+      "meta_capabilities": "c81b9485ef7f507a97317f844edfbfa4c874a1251ede1ca2352fe8b25de3deb2"
+    },
+    "skill_status": "current",
+    "licensed": true,
+    "statistics_definitions": 10,
+    "process_verified_before_and_after": true,
+    "matches_codex_baseline": true
+  }
+]

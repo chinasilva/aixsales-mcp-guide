@@ -1,11 +1,13 @@
-MIT License (Documentation, Examples, and Listed Verification Files)
+MIT License
 
 Copyright (c) 2026 AIXSales (https://aixsales.com/)
 
 Scope Notice:
 This MIT License applies ONLY to the documentation, Markdown guides, JSON configuration
-templates, CSV examples, and the following three verification files in this repository
-(`chinasilva/aixsales-mcp-guide`).
+templates, CSV examples, the AIXSales MCP Bridge source, package manifests, tests,
+and verification materials under bridge/, the root Dockerfile, .dockerignore and
+.gitignore, and the following three verification files in this repository
+(`chinasilva/aixsales-mcp-guide`). Third-party dependencies retain their own licenses.
 
 - verification/1.0.139/verify_mcp.py
 - verification/1.0.139/discovery-1.0.139.json
@@ -18,19 +20,19 @@ NOT open-source and are NOT covered by this license. They are proprietary commer
 software available exclusively under a paid license ($99.90/month) at https://aixsales.com/.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the materials identified in the Scope Notice above (the "Docs"), to deal
-in the Docs without restriction, including without limitation the rights
+of the materials identified in the Scope Notice above (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Docs, and to permit persons to whom the Docs are
+copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Docs.
+copies or substantial portions of the Software.
 
-THE DOCS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE DOCS OR THE USE OR OTHER DEALINGS IN THE
-DOCS.
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!LICENSE
+!bridge/
+bridge/*
+!bridge/package.json
+!bridge/package-lock.json
+!bridge/src/
+bridge/src/*
+!bridge/src/*.js
