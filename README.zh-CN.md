@@ -1,7 +1,6 @@
 # AIXSales MCP 与 Skill 集成指南
 
-[![chinasilva/aixsales-mcp-guide MCP server](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/badges/score.svg)](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide)
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7) [![chinasilva/aixsales-mcp-guide MCP server](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/badges/score.svg)](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide)
 
 [**AIXSales MCP Bridge**](./bridge/) 是采用 MIT 许可的 stdio 服务，提供 4 个只读工具。离线可查 Bridge 版本和连接配置，接入本机 Windows 桌面端后可查客户端版本、Skill 兼容状态及能力目录。[安装与验收](./bridge/README.md) · [Dockerfile](./Dockerfile) · [测试回执](./bridge/evidence/)
 
