@@ -1,5 +1,6 @@
 # AIXSales MCP 与 Skill 集成指南
 
+[![chinasilva/aixsales-mcp-guide MCP server](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/badges/score.svg)](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
 
 [**AIXSales MCP Bridge**](./bridge/) 是采用 MIT 许可的 stdio 服务，提供 4 个只读工具。离线可查 Bridge 版本和连接配置，接入本机 Windows 桌面端后可查客户端版本、Skill 兼容状态及能力目录。[安装与验收](./bridge/README.md) · [Dockerfile](./Dockerfile) · [测试回执](./bridge/evidence/)
@@ -64,6 +65,16 @@
 *提示：请将 `<LOCAL_PORT>` 与 `<YOUR_LOCAL_AIXSALES_MCP_TOKEN>` 替换为本地客户端实际生成的值，切勿将真实令牌提交到公开仓库。*
 
 ---
+
+## 在 Glama 上试用 AIXSales MCP Bridge
+
+[查看四个工具和质量评分](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide) · [查看工具参数](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/schema)
+
+Glama 已构建 Bridge 0.1.0，并通过 stdio 使用 MCP `2025-11-25` 发现全部四个工具。2026 年 12 月 19 日，Glama 给出的工具定义质量评级为 **A（3.7/5）**。
+
+无需安装 AIXSales 即可在项目页选择 **Try in Browser**，或使用 [MCP Inspector](https://glama.ai/mcp/inspector)，以 `{}` 调用 `bridge_version` 或 `bridge_status`。未连接桌面端时，状态会显示 `connected: false`。如需调用 `meta_get` 和 `meta_capabilities`，请在 Windows 电脑上按[本机接入说明](./bridge/README.md#connect-to-windows)配置，令牌只保留在本机。
+
+Glama 的评估范围仅限 Bridge 的四个工具。桌面端转发结果见[本地 Docker 和 Windows 对照记录](./bridge/evidence/)。
 
 ## Windows 正式版 MCP 只读验证
 

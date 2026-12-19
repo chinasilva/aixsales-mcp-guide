@@ -1,5 +1,6 @@
 # AIXSales MCP & Skill Integration Guide
 
+[![chinasilva/aixsales-mcp-guide MCP server](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/badges/score.svg)](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chinasilva-aixsales-mcp-guide-07489ad7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chinasilva-aixsales-mcp-guide-07489ad7)
 
 [**AIXSales MCP Bridge**](./bridge/) is an MIT-licensed stdio server with four read-only tools. Check the Bridge version and connection offline, or connect it to the local Windows app to read its version, Skill compatibility and capability catalog. [Install and verify](./bridge/README.md) · [Dockerfile](./Dockerfile) · [Test receipts](./bridge/evidence/)
@@ -77,9 +78,13 @@ In a separate test, **Codex CLI 0.179.0** called `meta_get` and `meta_capabiliti
 
 [Codex test and reproduction steps](./verification/1.0.139/CODEX-READONLY.md) · [Sanitized tool-call receipt](./verification/1.0.139/codex-readonly-1.0.139.json)
 
-## MCP Directory & Inspector
+## AIXSales MCP Bridge on Glama
 
-The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector) are general references. The Windows results above come from our local checks. We make no claim of a Glama build or score. Keep your desktop token on your PC.
+[Browse the four tools and their quality scores](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide) or [inspect their schemas](https://glama.ai/mcp/servers/chinasilva/aixsales-mcp-guide/schema). Glama built Bridge 0.1.0 and discovered all four tools over stdio using MCP `2025-11-25`. On December 19, 2026, Glama rated the tool definitions **A (3.7/5)**.
+
+To try the Bridge without installing AIXSales, select **Try in Browser** on the listing or use [MCP Inspector](https://glama.ai/mcp/inspector). Call `bridge_version` or `bridge_status` with `{}`. Without a local desktop connection, status reports `connected: false`. Use `meta_get` and `meta_capabilities` on your Windows PC with the [local setup](./bridge/README.md#connect-to-windows). Keep the desktop token on that PC.
+
+[Local Docker and Windows checks](./bridge/evidence/) compare the Bridge with the desktop interface. Glama's evaluation covers the four Bridge tools only.
 
 ---
 
