@@ -2,6 +2,8 @@
 
 AIXSales includes an MCP server in a commercial Windows 10/11 x64 desktop application. The guide repository contains setup materials. This optional probe is a separate client for verification. It cannot start the desktop, execute tools, or grant a license. A reviewer needs a licensed installation on the same PC. A hosted directory cannot reach the reviewer's loopback address.
 
+For the subsequent test that invoked two read-only tools, see [Codex tool-call verification](./CODEX-READONLY.md).
+
 ## Observed on release 1.0.139
 
 On 2026-12-18 at 17:33 UTC (2026-12-19 01:33 in China), we ran the original installed Windows application from an isolated copy. We verified the program files against the signed production inventory and started with empty data directories. A separate test connection was prepared and the user activated the desktop interactively. The process listening on loopback matched the verified executable. The existing development instance was excluded.

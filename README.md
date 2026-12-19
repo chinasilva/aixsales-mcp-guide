@@ -10,7 +10,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 - 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
 - 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
-> **Important:** The [MIT license](./LICENSE) covers the documentation, examples, and the two verification files listed there. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
+> **Important:** The [MIT license](./LICENSE) covers the documentation, examples, and the verification files listed there. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
 
 ---
 
@@ -65,9 +65,15 @@ After installing and activating **AIXSales for Windows**, choose one of the **5 
 
 ## Windows MCP verification
 
-Two local checks of the activated Windows **1.0.139** release each returned **139 MCP tools** with matching names and input schemas. Both checks used an isolated copy of the installed application. Neither invoked any tools. This version-specific discovery count is separate from the 81 native platform features.
+Two local discovery checks of the activated Windows **1.0.139** release each returned **139 MCP tools** with matching names and input schemas. Both checks used an isolated copy of the installed application. Neither invoked any tools. This version-specific discovery count is separate from the 81 native platform features.
 
 [Reproduce the check](./verification/1.0.139/VERIFICATION.md) · [Read the sanitized receipt](./verification/1.0.139/discovery-1.0.139.json) · [Inspect the Python probe](./verification/1.0.139/verify_mcp.py)
+
+### Read-only calls from Codex
+
+In a separate test, **Codex CLI 0.179.0** called `meta_get` and `meta_capabilities` twice each. Both sessions confirmed the license and Skill compatibility and returned 10 statistics capability definitions. No business accounts were queried.
+
+[Codex test and reproduction steps](./verification/1.0.139/CODEX-READONLY.md) · [Sanitized tool-call receipt](./verification/1.0.139/codex-readonly-1.0.139.json)
 
 ## MCP Directory & Inspector
 
@@ -84,4 +90,4 @@ The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP In
 | [FAQ.md](./FAQ.md) | Frequently asked questions on licensing, privacy, and MCP setup |
 | [CHANGELOG.md](./CHANGELOG.md) | Documentation updates |
 | [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
-| [LICENSE](./LICENSE) | MIT license for documentation, examples and the two listed verification files |
+| [LICENSE](./LICENSE) | MIT license for documentation, examples and the listed verification files |

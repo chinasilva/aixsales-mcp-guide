@@ -1,0 +1,70 @@
+{
+  "utc_start": "2026-12-19T02:01:57+00:00",
+  "client": "codex-cli 0.179.0",
+  "mode": "Codex app-server stdio, ephemeral thread, mcpServer/tool/call over direct Streamable HTTP",
+  "release": "1.0.139",
+  "isolated_production_process_checked": true,
+  "business_account_queries": 0,
+  "skill_manifest_version": "1.20.0",
+  "calls": [
+    {
+      "tool": "meta_get",
+      "utc": "2026-12-19T02:01:59+00:00",
+      "isError": false,
+      "structured_matches_text": true,
+      "response_sha256": "3d923a746b83b6655a3a8c7a3968ea1614046fdb747f7bfb7d9cff968cd09a7b",
+      "elapsed_ms": 16,
+      "client_version": "1.0.139",
+      "api_version": 1,
+      "licensed": true,
+      "skill_status": "current",
+      "server_skill_version": "1.20.0",
+      "operation_count": 139,
+      "by_kind": {
+        "write": 83,
+        "read": 47,
+        "destructive": 9
+      }
+    },
+    {
+      "tool": "meta_capabilities",
+      "utc": "2026-12-19T02:01:59+00:00",
+      "isError": false,
+      "structured_matches_text": true,
+      "response_sha256": "c81b9485ef7f507a97317f844edfbfa4c874a1251ede1ca2352fe8b25de3deb2",
+      "elapsed_ms": 0,
+      "module": "statistics",
+      "returned_count": 10,
+      "capability_ids": [
+        "accounts.insights",
+        "accounts.insights.sync",
+        "accounts.insights.schedule",
+        "accounts.stats",
+        "accounts.insights.filters",
+        "statistics.works_view",
+        "statistics.works_sync",
+        "statistics.works_order",
+        "statistics.open_work",
+        "statistics.daily_chart"
+      ]
+    }
+  ],
+  "allowed_read_only_tools": [
+    "meta_capabilities",
+    "meta_get"
+  ],
+  "read_only_hints_checked": true,
+  "result": "PASS",
+  "utc_end": "2026-12-19T02:02:00+00:00",
+  "same_process_after_calls": true,
+  "previous_run": {
+    "utc": "2026-12-19T02:01:28+00:00",
+    "both_calls_succeeded": true,
+    "codex_exit": 0,
+    "matches_both_response_digests": true,
+    "post_run_note": "The first run hit a temporary directory lock after Codex exited. Results compared using response digests from its console output."
+  },
+  "server_version": "1.0.139",
+  "codex_exit_code": 0,
+  "exposed_to_test_session": 2
+}
