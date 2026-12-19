@@ -12,7 +12,7 @@
 - 💳 定价：**$99.90 / 月**（商业授权 · 非开源）
 - 💻 运行平台：Windows 10 / 11 (64-bit) 桌面端
 
-> **说明：** [MIT 许可](./LICENSE)覆盖 Bridge、容器构建文件、本仓库的文档、示例及许可中列明的验证文件。**AIXSales 桌面端软件本身为商业闭源软件（$99.90/月）**，不包含在本仓库开源许可范围内。
+> [MIT 许可](./LICENSE)适用于 Bridge 和 [NOTICE](./NOTICE) 列明的材料。AIXSales 桌面应用继续采用商业闭源授权。
 
 ---
 
@@ -79,6 +79,18 @@
 
 ---
 
+## MIT 许可适用范围
+
+[MIT 许可](./LICENSE)仅适用于 `chinasilva/aixsales-mcp-guide` 仓库中的文档、Markdown 指南、JSON 配置模板、CSV 示例、`bridge/` 下的 AIXSales MCP Bridge 源码、包清单、测试和验证材料，以及根目录的 `Dockerfile`、`.dockerignore`、`.gitignore` 和以下三个验证文件。第三方依赖各自保留原有许可证。
+
+- [`verification/1.0.139/verify_mcp.py`](./verification/1.0.139/verify_mcp.py)
+- [`verification/1.0.139/discovery-1.0.139.json`](./verification/1.0.139/discovery-1.0.139.json)
+- [`verification/1.0.139/codex-readonly-1.0.139.json`](./verification/1.0.139/codex-readonly-1.0.139.json)
+
+### 商业软件排除声明
+
+AIXSales Windows 桌面应用、二进制文件、后端服务、平台原生工具（29 个 TikTok 工具和 52 个 Facebook 工具）以及商业版 Skill/MCP 运行时均为专有闭源软件，不在本 MIT 许可范围内。这些软件仅通过 [AIXSales 官网](https://aixsales.com/) 提供付费商业授权，价格为每月 99.90 美元。
+
 ## 仓库目录
 
 | 路径 | 说明 |
@@ -88,4 +100,5 @@
 | [FAQ.md](./FAQ.md) | 授权、隐私与 MCP 常见问题 |
 | [CHANGELOG.md](./CHANGELOG.md) | 文档更新记录 |
 | [README.md](./README.md) | 英文说明 |
-| [LICENSE](./LICENSE) | MIT 协议（Bridge、文档、示例和列明的验证文件，不含商业客户端） |
+| [LICENSE](./LICENSE) | MIT 许可正文 |
+| [NOTICE](./NOTICE) | 许可适用范围和商业软件排除声明 |

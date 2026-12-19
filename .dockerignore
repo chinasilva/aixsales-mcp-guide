@@ -1,6 +1,7 @@
 *
 !Dockerfile
 !LICENSE
+!NOTICE
 !bridge/
 bridge/*
 !bridge/package.json

@@ -12,7 +12,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 - 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
 - 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
-> **Important:** The [MIT license](./LICENSE) covers the Bridge, its container build files, documentation, examples and the listed verification files. The **AIXSales desktop application is commercial, closed-source software ($99.90/month)** and is **not** open-source.
+> The [MIT license](./LICENSE) covers the Bridge and the materials listed in [NOTICE](./NOTICE). The AIXSales desktop application remains commercial and closed source.
 
 ---
 
@@ -83,6 +83,25 @@ The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP In
 
 ---
 
+## MIT license scope
+
+The [MIT license](./LICENSE) applies ONLY to the documentation, Markdown guides, JSON configuration
+templates, CSV examples, the AIXSales MCP Bridge source, package manifests, tests,
+and verification materials under `bridge/`, the root `Dockerfile`, `.dockerignore` and
+`.gitignore`, and the following three verification files in this repository
+(`chinasilva/aixsales-mcp-guide`). Third-party dependencies retain their own licenses.
+
+- [`verification/1.0.139/verify_mcp.py`](./verification/1.0.139/verify_mcp.py)
+- [`verification/1.0.139/discovery-1.0.139.json`](./verification/1.0.139/discovery-1.0.139.json)
+- [`verification/1.0.139/codex-readonly-1.0.139.json`](./verification/1.0.139/codex-readonly-1.0.139.json)
+
+### Proprietary software
+
+The AIXSales Windows desktop application, binaries, backend services, native platform
+tools (29 TikTok tools and 52 Facebook tools), and commercial Skill/MCP runtimes are
+NOT open-source and are NOT covered by this license. They are proprietary commercial
+software available exclusively under a paid license ($99.90/month) at [AIXSales](https://aixsales.com/).
+
 ## Repository Structure
 
 | Path | Description |
@@ -92,4 +111,5 @@ The [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP In
 | [FAQ.md](./FAQ.md) | Frequently asked questions on licensing, privacy, and MCP setup |
 | [CHANGELOG.md](./CHANGELOG.md) | Documentation updates |
 | [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
-| [LICENSE](./LICENSE) | MIT license for the Bridge and the other materials listed there |
+| [LICENSE](./LICENSE) | MIT license text |
+| [NOTICE](./NOTICE) | License scope and proprietary software exclusions |

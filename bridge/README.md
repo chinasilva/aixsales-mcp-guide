@@ -1,6 +1,6 @@
 # AIXSales MCP Bridge
 
-A local stdio server for MCP clients that launch a command. It starts on Linux or Windows with no account, license, network service or secrets. Two diagnostics work independently. The other two tools read metadata from the commercial Windows application on the same machine. The [MIT license](LICENSE) covers this Bridge. The [desktop license](../LICENSE) remains separate.
+A local stdio server for MCP clients that launch a command. It starts on Linux or Windows with no account, license, network service or secrets. Two diagnostics work independently. The other two tools read metadata from the commercial Windows application on the same machine. The [MIT license](LICENSE) covers this Bridge. The [scope notice](https://github.com/chinasilva/aixsales-mcp-guide/blob/main/NOTICE) explains the separate commercial license for the desktop application.
 
 | Tool | Input | What happens |
 | --- | --- | --- |

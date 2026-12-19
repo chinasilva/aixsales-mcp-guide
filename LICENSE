@@ -2,25 +2,8 @@ MIT License
 
 Copyright (c) 2026 AIXSales (https://aixsales.com/)
 
-Scope Notice:
-This MIT License applies ONLY to the documentation, Markdown guides, JSON configuration
-templates, CSV examples, the AIXSales MCP Bridge source, package manifests, tests,
-and verification materials under bridge/, the root Dockerfile, .dockerignore and
-.gitignore, and the following three verification files in this repository
-(`chinasilva/aixsales-mcp-guide`). Third-party dependencies retain their own licenses.
-
-- verification/1.0.139/verify_mcp.py
-- verification/1.0.139/discovery-1.0.139.json
-- verification/1.0.139/codex-readonly-1.0.139.json
-
-Exclusion of Proprietary Software:
-The AIXSales Windows desktop application, binaries, backend services, native platform
-tools (29 TikTok tools and 52 Facebook tools), and commercial Skill/MCP runtimes are
-NOT open-source and are NOT covered by this license. They are proprietary commercial
-software available exclusively under a paid license ($99.90/month) at https://aixsales.com/.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the materials identified in the Scope Notice above (the "Software"), to deal
+of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
