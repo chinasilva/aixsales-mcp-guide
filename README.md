@@ -119,4 +119,4 @@ software available exclusively under a paid license ($99/month) at [AIXSales](ht
 | [NOTICE](./NOTICE) | License scope and proprietary software exclusions |
 
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/chinasilva-aixsales-mcp-guide-jx2j96?variant=verified&v=8ef848f71655e756bde0c7977500b6eb)](https://m8ven.ai/mcp/chinasilva-aixsales-mcp-guide-jx2j96?s=readme)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/chinasilva/aixsales-mcp-guide?variant=verified)](https://m8ven.ai/mcp/chinasilva/aixsales-mcp-guide?s=readme) <!-- [![M8ven Score](https://m8ven.ai/badge/mcp/chinasilva-aixsales-mcp-guide-jx2j96?v=8ef848f71655e756bde0c7977500b6eb)](https://m8ven.ai/mcp/chinasilva-aixsales-mcp-guide-jx2j96?s=readme) -->
