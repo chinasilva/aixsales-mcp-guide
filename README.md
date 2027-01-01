@@ -4,12 +4,12 @@
 
 [**AIXSales MCP Bridge**](./bridge/) is an MIT-licensed stdio server with four read-only tools. Check the Bridge version and connection offline, or connect it to the local Windows app to read its version, Skill compatibility and capability catalog. [Install and verify](./bridge/README.md) · [Dockerfile](./Dockerfile) · [Test receipts](./bridge/evidence/)
 
-Official documentation, MCP configuration examples, and Skill guides for **AIXSales** — a **commercial, closed-source, local-first Windows (64-bit) desktop workspace ($99.90/month)** that turns your local AI agent into a **TikTok & Facebook lead generation engine**.
+Official documentation, MCP configuration examples, and Skill guides for **AIXSales** — a **commercial, closed-source, local-first Windows (64-bit) desktop workspace ($99/month)** that turns your local AI agent into a **TikTok & Facebook lead generation engine**.
 
 - 🌐 Official Website: [https://aixsales.com/](https://aixsales.com/)
 - 🔌 AI Agent Integration: [https://aixsales.com/ai-agent-integration/](https://aixsales.com/ai-agent-integration/)
 - 📖 Help Center: [https://aixsales.com/en/help/](https://aixsales.com/en/help/)
-- 💳 Pricing: **$99.90 / month** (Commercial License · Proprietary Software)
+- 💳 Pricing: **$99 / month** (Commercial License · Proprietary Software)
 - 💻 Platform: Windows 10 / 11 (64-bit) Desktop
 
 > The [MIT license](./LICENSE) covers the Bridge and the materials listed in [NOTICE](./NOTICE). The AIXSales desktop application remains commercial and closed source.
@@ -39,7 +39,7 @@ Official documentation, MCP configuration examples, and Skill guides for **AIXSa
 - [Social Media Agency](https://aixsales.com/solutions/social-media-agency/) — Local-first client account isolation with human approval gates
 
 ### Comparisons
-- [AIXSales vs. Phantombuster](https://aixsales.com/vs/phantombuster/) — Local Windows desktop ($99.90/mo) vs. cloud browser Phantoms and session cookie uploads
+- [AIXSales vs. Phantombuster](https://aixsales.com/vs/phantombuster/) — Local Windows desktop ($99/mo) vs. cloud browser Phantoms and session cookie uploads
 - [AIXSales vs. Apify](https://aixsales.com/vs/apify/) — Purpose-built TikTok & Facebook workspace vs. variable compute-unit scraping Actors
 
 ---
@@ -104,7 +104,7 @@ and verification materials under `bridge/`, the root `Dockerfile`, `.dockerignor
 The AIXSales Windows desktop application, binaries, backend services, native platform
 tools (29 TikTok tools and 52 Facebook tools), and commercial Skill/MCP runtimes are
 NOT open-source and are NOT covered by this license. They are proprietary commercial
-software available exclusively under a paid license ($99.90/month) at [AIXSales](https://aixsales.com/).
+software available exclusively under a paid license ($99/month) at [AIXSales](https://aixsales.com/).
 
 ## Repository Structure
 
@@ -117,3 +117,6 @@ software available exclusively under a paid license ($99.90/month) at [AIXSales]
 | [README.zh-CN.md](./README.zh-CN.md) | 简体中文说明 |
 | [LICENSE](./LICENSE) | MIT license text |
 | [NOTICE](./NOTICE) | License scope and proprietary software exclusions |
+
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/chinasilva-aixsales-mcp-guide-jx2j96?v=8ef848f71655e756bde0c7977500b6eb&variant=verified)](https://m8ven.ai/mcp/chinasilva-aixsales-mcp-guide-jx2j96?s=readme)
